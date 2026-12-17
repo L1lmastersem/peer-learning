@@ -25,6 +25,8 @@ const sneakers = [
   new Sneaker("Court", 120, 3),
   new Sneaker("Trail", 150, 7),
   new Sneaker("Classic", 60, 20),
+  new sneaker ("Cross-trainers", 90, 15),
+  new sneaker ("slip-ons",70, 10)
 ];
 
 console.log("VOOR (naam, prijs, voorraad)");
@@ -39,4 +41,9 @@ for (const sneaker of sneakers) {
 console.log("NA (naam, prijs, voorraad)");
 for (const sneaker of sneakers) {
   sneaker.toon();
+}
+
+console.log("NA (naam, prijs, voorraad)");
+for (const sneaker of sneakers) {
+  sneaker.pasAan();
 }
